@@ -1,13 +1,13 @@
 # Xychen
 
-The official Xychen website: a creator-led home for game coverage, practical guides, discoveries, and updates.
+The official Xychen website: a creator led home for game coverage, practical guides, discoveries, and updates.
 
 ## Stack
 
-- [Astro](https://astro.build/) for static-first page rendering
+- [Astro](https://astro.build/) for static first page rendering
 - TypeScript for project configuration and browser scripts
 - Plain CSS for the responsive design system
-- GitHub Actions for pull-request validation
+- GitHub Actions for pull request validation
 - Vercel for hosting
 
 ## Requirements
@@ -64,7 +64,7 @@ public/         Static public assets
 
 ## Deployment
 
-The project uses static output and is deployed on Vercel. Pull requests run the Astro type-check and production build before changes can be merged.
+The project uses static output and is deployed on Vercel. Pull requests run the Astro type check and production build before changes can be merged.
 
 ## Contribution workflow
 
