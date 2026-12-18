@@ -48,7 +48,7 @@ public/         Static public assets
 ## Content integrity
 
 - External information should identify its source.
-- Time-sensitive information should include relevant dates.
+- Time sensitive information should include relevant dates.
 - Rumors, leaks, and unverified claims must be labeled as unconfirmed.
 - Drafts and placeholder sections must not be presented as published or verified content.
 
